@@ -1,11 +1,11 @@
 {
-  "name": "scratchpad-mcp-v2",
+  "name": "@iflow-mcp/pc035860-scratchpad-mcp-v2",
   "version": "1.0.0",
   "description": "A simplified MCP server for context sharing between sub-agents",
   "type": "module",
   "main": "./dist/server.js",
   "bin": {
-    "scratchpad-mcp-v2": "./dist/server.js"
+    "iflow-mcp-pc035860-scratchpad-mcp-v2": "./dist/server.js"
   },
   "scripts": {
     "dev": "tsup --watch",
